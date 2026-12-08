@@ -1,0 +1,22 @@
+tty: true
+
+driver:
+  enabled: true
+  kind: modern_ebpf
+
+collectors:
+  kubernetes:
+    enabled: true
+
+falco:
+  json_output: true
+  json_include_output_property: true
+  log_stderr: true
+  log_stdout: true
+  priority: warning
+
+# Optional: Falcosidekick + Web-UI für Weiterleitung (SMTP/Webhook/Prometheus)
+falcosidekick:
+  enabled: true
+  webui:
+    enabled: true
